@@ -3,6 +3,11 @@
 Änderungen an der Website von Andreas Göttl IT Service. Ton, Sie-Anrede und
 Farbwelt (#f5f1e8, Light/Dark) wurden dabei nicht angetastet.
 
+## 2026-11-29 – Impressum aktualisiert
+
+- „Angaben gemäß § 5 TMG“ → „§ 5 DDG“ (TMG seit 14.05.2024 außer Kraft).
+- Hinweis und Link zur EU-OS-Plattform entfernt (Plattform seit 20.07.2025 eingestellt). Hinweis zur Verbraucherschlichtung bleibt.
+
 ## 2026-11-29 – Kurze Preisbox
 
 - Preisbox im Kontaktbereich auf das Wesentliche gekürzt (50 €/Std., erste Einschätzung kostenlos) mit Link, der die FAQ „Was kostet die Hilfe?“ öffnet. Takt, Mindestzeiten, Anfahrt und § 19 UStG stehen vollständig in der FAQ.
