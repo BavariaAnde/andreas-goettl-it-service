@@ -3,6 +3,10 @@
 Änderungen an der Website von Andreas Göttl IT Service. Ton, Sie-Anrede und
 Farbwelt (#f5f1e8, Light/Dark) wurden dabei nicht angetastet.
 
+## 2026-11-29 – Einheitliche Preisangabe
+
+- Preis im Kontaktbereich und in der FAQ (sichtbar und JSON-LD) vereinheitlicht: erste Einschätzung kostenlos, danach 50 €/Std. im 15-Minuten-Takt (12,50 € je angefangene 15 Minuten), vor Ort und per Fernwartung gleich; bei Vor-Ort-Terminen zzgl. 0,50 €/km für Hin- und Rückfahrt ab Roßbach, vorab genannt. „In der Regel“ entfällt.
+
 ## 2026-11-09 – Kürzere Seite mit sichtbarem Profil
 
 - Gesamtseite auf vier Bereiche gestrafft: Einstieg, Leistungen, persönliche Vorstellung mit Profilverweisen, Kontakt mit FAQ.
