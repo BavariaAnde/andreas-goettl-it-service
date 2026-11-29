@@ -3,6 +3,10 @@
 Änderungen an der Website von Andreas Göttl IT Service. Ton, Sie-Anrede und
 Farbwelt (#f5f1e8, Light/Dark) wurden dabei nicht angetastet.
 
+## 2026-11-29 – Kurze Preisbox
+
+- Preisbox im Kontaktbereich auf das Wesentliche gekürzt (50 €/Std., erste Einschätzung kostenlos) mit Link, der die FAQ „Was kostet die Hilfe?“ öffnet. Takt, Mindestzeiten, Anfahrt und § 19 UStG stehen vollständig in der FAQ.
+
 ## 2026-11-29 – Preismodell konkretisiert
 
 - Preisbox und FAQ „Was kostet die Hilfe?“ (sichtbar und JSON-LD) an das neue Preismodell angepasst: 50 €/Std. für Privat- und Geschäftskunden, erste telefonische Einschätzung kostenlos (bis ca. 15 Min.), 15-Minuten-Takt zu 12,50 €, mindestens 15 Min. Fernwartung bzw. 30 Min. vor Ort, Anfahrt 0,50 €/gefahrenem km (Hin- und Rückfahrt ab Roßbach), mindestens 10 €, keine Fahrzeit. Kleinunternehmer-Hinweis (§ 19 UStG, Endpreise) ergänzt. Gleiche Werte wie in BelegFlow.

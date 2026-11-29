@@ -990,6 +990,7 @@ h3 {
 .contact-card h2{font-size:clamp(1.5rem,2.5vw,2rem)}
 .contact-card .contact-area{font-size:.9rem;line-height:1.65}
 .contact-card .price-info{margin-bottom:16px;padding:8px 12px}
+.price-info a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .contact-actions{margin-top:16px}
 .contact-faq{min-width:0;scroll-margin-top:calc(var(--header-height) + 12px)}
 .contact-faq h2{font-size:1.5rem;margin-bottom:18px}

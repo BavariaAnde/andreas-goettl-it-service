@@ -153,4 +153,12 @@
       });
     }
   });
+
+  // Link aus der Preisbox öffnet die Kosten-Frage in den FAQ.
+  document.querySelectorAll('[data-open-faq]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target && target.tagName === 'DETAILS') target.open = true;
+    });
+  });
 })();
