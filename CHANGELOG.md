@@ -3,6 +3,11 @@
 Änderungen an der Website von Andreas Göttl IT Service. Ton, Sie-Anrede und
 Farbwelt (#f5f1e8, Light/Dark) wurden dabei nicht angetastet.
 
+## 2026-11-30 – Datenschutz für die Kundenseite, Direktlinks
+
+- Datenschutzerklärung: neue Abschnitte „Rechnungen und Angebote online (invoice.andreas-goettl.de)“ (eigener Server, Cloudflare-Tunnel, keine Cookies) und „Versand per E-Mail“ (SMTP2GO, EU-Server). „Ihre Rechte“ ist jetzt Abschnitt 10.
+- `andreas-goettl.de/#impressum` und `/#datenschutz` öffnen das jeweilige Fenster direkt (Links von der Kundenseite). Cache-Busting `script.js?v=2`.
+
 ## 2026-11-29 – Impressum aktualisiert
 
 - „Angaben gemäß § 5 TMG“ → „§ 5 DDG“ (TMG seit 14.05.2024 außer Kraft).
