@@ -154,6 +154,15 @@
     }
   });
 
+  // Direktlinks andreas-goettl.de/#impressum bzw. /#datenschutz (z. B. von
+  // der Kundenseite invoice.andreas-goettl.de) öffnen das Fenster gleich.
+  const modalAusHash = () => {
+    const id = window.location.hash.slice(1);
+    if (id && document.getElementById(id)?.hasAttribute('data-modal')) openModal(id);
+  };
+  modalAusHash();
+  window.addEventListener('hashchange', modalAusHash);
+
   // Link aus der Preisbox öffnet die Kosten-Frage in den FAQ.
   document.querySelectorAll('[data-open-faq]').forEach((link) => {
     link.addEventListener('click', () => {
