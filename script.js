@@ -154,6 +154,16 @@
     }
   });
 
+  // Direktlinks (z. B. aus Rechnungs-Mails): /#impressum und /#datenschutz
+  // öffnen das jeweilige Fenster.
+  const openFromHash = () => {
+    const id = window.location.hash.slice(1);
+    const modal = id ? document.getElementById(id) : null;
+    if (modal && modal.hasAttribute('data-modal')) openModal(id);
+  };
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+
   // Link aus der Preisbox öffnet die Kosten-Frage in den FAQ.
   document.querySelectorAll('[data-open-faq]').forEach((link) => {
     link.addEventListener('click', () => {
